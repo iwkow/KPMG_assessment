@@ -54,9 +54,3 @@ test('POST /api/tasks returns 400 when title is missing', async () => {
   }
 });
 
-// 
-// 
-// 
-// git status  AFTER
-// git commit -m "Complete full-stack task management assessment"
-// git push -u origin main
